@@ -9,11 +9,11 @@ Pod::Spec.new do |s|
                    项目通用分类库，方便开发使用。
                    DESC
 
-  s.homepage     = "https://github.com/EricBZH/BZCategory"
+  s.homepage     = "https://github.com/EricBZH/ios-bz-category"
 
   s.license      = { :type => "MIT", :file => "LICENSE" }
   s.author             = { "EricBup" => "375298211@qq.com" }
-  s.source       = { :git => "https://github.com/EricBZH/BZCategory.git", :tag => "#{s.version}" }
+  s.source       = { :git => "https://github.com/EricBZH/ios-bz-category.git", :tag => "#{s.version}" }
 
   s.ios.deployment_target = '8.0'
   s.requires_arc = true
